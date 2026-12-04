@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e271-active-identification-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e271-active-identification-2026-11-25/",
+   "decision_id": "fd_5d095a96107a4f77b94f6453",
+   "ip_flagged": 0,
+   "merkle_root": "c6c1699dfcbf0ea9e5117f9155e26714b5413c87b004299ddb8ae7674fa02484",
+   "seal_label": "OMEGA-000000227",
+   "seal_number": 227,
+   "sealed_at": "2026-11-25T13:40:09Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e271_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e271.verify.v1\", \"checks\": 43, \"passed\": 43, \"failed\": [], \"verdict\": \"NOT_SUPPORTED\"}"
+  }
+ }
+}
